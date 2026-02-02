@@ -11,6 +11,10 @@
  * Learn more at https://developers.cloudflare.com/workers/
  */
 
+import {make} from "pureimage";
+
+console.log(make(1, 1));
+
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
 		return new Response('Hello World!');
